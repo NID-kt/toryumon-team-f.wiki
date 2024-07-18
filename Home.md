@@ -1,1 +1,4 @@
-Welcome to the toryumon-team-f wiki!
+
+- 7/18
+  - 一旦 技育博 にしようかなぁ
+
