@@ -5,6 +5,12 @@
 - [Figma](https://www.figma.com/design/ccbn5tzDDsSkV0OQLPMPmO/%E3%81%A6%E3%81%8F%E3%81%A6%E3%81%8F%E3%83%80%E3%82%A4%E3%82%A8%E3%83%83%E3%83%88?m=auto&t=LXya2PfHRqdiwWry-6)
 - [Figjam](https://www.figma.com/board/GpkDuvTEpOdyOsjMlBtXoB/%E3%81%A6%E3%81%8F%E3%81%A6%E3%81%8F%E3%83%80%E3%82%A4%E3%82%A8%E3%83%83%E3%83%88?t=LXya2PfHRqdiwWry-6)
 
+## フェーズ
+
+![image](https://github.com/user-attachments/assets/9cc8efb8-b7da-4ea9-8406-40a7bbc5f5cb)
+
+
+
 ## スケジュール
 
 - 8/1くらいまではアイデア出し
